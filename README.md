@@ -1,4 +1,4 @@
-> Compatibility build **1.0.96** targets **Endstone 0.11.17 / BDS 1.26.70.3**, protocol **2259**. Use the matching **BlockData 0.6.11**, **Enchantment 1.1.9** and **WorldChunks 0.3.6** bundles where applicable. API level remains **0.11**. Preserve configuration and player data; historical validation below refers to its original builds.
+> Compatibility build **1.0.97** targets **Endstone 0.11.18 / BDS 1.26.71.1**, protocol **2259**, API level **0.11**. Use **BlockData 0.6.12** on Linux x86-64 with CPython **3.14** for the optional native integration. Preserve configuration and player data. Earlier validation records apply to their original builds.
 
 > Item-storage safety release **1.0.94**, Endstone **0.11.15 / BDS 1.26.60.6**. Install **InventoryUI 2.0.10** with this version. Full item NBT and auxiliary data are required; unreadable saved items block opening instead of being replaced with empty slots. Accepted ordinary backpack transactions checkpoint before acknowledgement. Failed primary saves remain in `backpacks.recovery.sqlite3` and pause moves until replay succeeds. Keep that journal with plugin data during backup/migration. Virtual-storage reconciliation checkpoints on the following tick.
 >
@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <img alt="Endstone 0.11.17" src="https://img.shields.io/badge/Endstone-0.11.17-52b7a8?style=flat-square">
+  <img alt="Endstone 0.11.18" src="https://img.shields.io/badge/Endstone-0.11.18-52b7a8?style=flat-square">
   <img alt="API 0.11" src="https://img.shields.io/badge/API-0.11-63b8ff?style=flat-square">
-  <img alt="BDS 1.26.65.1" src="https://img.shields.io/badge/BDS-1.26.65.1-8b7dff?style=flat-square">
+  <img alt="BDS 1.26.71.1" src="https://img.shields.io/badge/BDS-1.26.71.1-8b7dff?style=flat-square">
   <img alt="Python >=3.11" src="https://img.shields.io/badge/Python-%3E=3.11-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
 </p>
 
@@ -35,7 +35,7 @@
 
 ## Overview
 
-High-fidelity SQLite/MySQL-backed backpacks plugin utilizing endstone-inventoryui. This release is aligned with Endstone 0.11.15 and Minecraft Bedrock Dedicated Server 1.26.60.6, and is distributed as a Python wheel for direct installation in an Endstone server.
+High-fidelity SQLite/MySQL-backed backpacks plugin utilizing endstone-inventoryui. This release is aligned with Endstone 0.11.18 and Minecraft Bedrock Dedicated Server 1.26.71.1, and is distributed as a Python wheel for direct installation in an Endstone server.
 
 ## What it does
 
@@ -62,23 +62,23 @@ High-fidelity SQLite/MySQL-backed backpacks plugin utilizing endstone-inventoryu
 
 | Component | Supported version |
 |---|---|
-| Endstone | `0.11.15` |
+| Endstone | `0.11.18` |
 | Endstone API | `0.11` |
-| Bedrock Dedicated Server | `1.26.60.6` |
+| Bedrock Dedicated Server | `1.26.71.1` |
 | Python | `>=3.11` |
-| Plugin release | `v1.0.94` |
+| Plugin release | `v1.0.97` |
 
 ## Install
 
 Download both required wheels over HTTPS:
 
-- [InventoryUI `v2.0.10`](https://github.com/TheNINJALLO/endstone-inventoryui/releases/download/v2.0.10/endstone_inventoryui-2.0.10-py3-none-any.whl)
-- [Ninjo's Backpacks `v1.0.95`](https://github.com/TheNINJALLO/endstone-ninjos-backpacks/releases/download/v1.0.95/endstone_ninjos_backpacks-1.0.95-py3-none-any.whl)
+- [InventoryUI `v2.0.12`](https://github.com/TheNINJALLO/endstone-inventoryui/releases/download/v2.0.12/endstone_inventoryui-2.0.12-py3-none-any.whl)
+- [Ninjo's Backpacks `v1.0.97`](https://github.com/TheNINJALLO/endstone-ninjos-backpacks/releases/download/v1.0.97/endstone_ninjos_backpacks-1.0.97-py3-none-any.whl)
 
 Copy the downloaded wheel into the server's `plugins/` directory, remove any older wheel for the same plugin, and restart Endstone.
 
 > [!IMPORTANT]
-> Remove older InventoryUI and Backpacks wheels before installing these releases. Use Endstone `0.11.15` with BDS `1.26.60.6`, and back up worlds and plugin data before upgrading a production server.
+> Remove older InventoryUI and Backpacks wheels before installing these releases. Use Endstone `0.11.18` with BDS `1.26.71.1`, and back up worlds and plugin data before upgrading a production server.
 
 ## Configuration and secrets
 
